@@ -1,5 +1,5 @@
 # AI Google Form Autofill Tool
-
+![Auto-Fill](Auto-Fill.png)
 An AI-powered Google Form autofiller built with:
 - Frontend: HTML, CSS, Vanilla JS
 - Backend: Node.js + Express
