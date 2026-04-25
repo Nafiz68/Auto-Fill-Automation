@@ -1,0 +1,4 @@
+node_modules/
+.env
+.pw-user-data/
+.chrome-cdp-profile/

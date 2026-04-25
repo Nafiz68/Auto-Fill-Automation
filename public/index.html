@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Google Form Autofill</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-shape bg-shape-one"></div>
+    <div class="bg-shape bg-shape-two"></div>
+
+    <main class="app-shell">
+      <section class="hero">
+        <p class="badge">AI + Playwright + Groq</p>
+        <h1>Google Form Autofill Assistant</h1>
+        <p>
+          Paste a form URL, provide your profile once, and watch the browser fill the
+          form fields automatically.
+        </p>
+      </section>
+
+      <section class="panel">
+        <form id="autofillForm">
+          <label for="formUrl">Google Form URL</label>
+          <input id="formUrl" name="formUrl" type="url" required placeholder="https://docs.google.com/forms/..." />
+
+          <div class="grid two-col">
+            <div>
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Jane Doe" />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="jane@example.com" />
+            </div>
+          </div>
+
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" placeholder="+1 555 123 4567" />
+
+          <label for="customAnswer">Custom Answer (Long Text)</label>
+          <textarea
+            id="customAnswer"
+            name="customAnswer"
+            rows="4"
+            placeholder="Write a default answer for long text or unknown questions..."
+          ></textarea>
+
+          <button id="startBtn" type="submit">Start Autofill</button>
+        </form>
+
+        <div class="status-wrap">
+          <h2>Status</h2>
+          <p id="statusText" class="status-text">Idle. Ready to run.</p>
+          <pre id="resultBox" class="result-box"></pre>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

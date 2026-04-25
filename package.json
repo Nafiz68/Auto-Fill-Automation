@@ -1,0 +1,16 @@
+{
+  "name": "ai-google-form-autofill",
+  "version": "1.0.0",
+  "description": "AI-powered Google Form autofill tool using Express, Playwright, and Groq",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "chrome:cdp": "powershell -ExecutionPolicy Bypass -File ./scripts/start-chrome-cdp.ps1"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "playwright": "^1.49.1"
+  }
+}
